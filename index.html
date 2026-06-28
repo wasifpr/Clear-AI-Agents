@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clear AI | The Uncensored & Latest AI Platform</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+        :root {
+            --bg-dark: #0a0a0f;
+            --surface: #13131a;
+            --neon-purple: #7c3aed;
+            --neon-blue: #3b82f6;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* --- Navbar --- */
+        header {
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--neon-blue), var(--neon-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .login-btn {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1.5rem;
+            border: 1px solid var(--neon-purple);
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        .login-btn:hover {
+            background-color: rgba(124, 58, 237, 0.1);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            text-align: center;
+            padding: 6rem 5% 4rem;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+        }
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--neon-purple), var(--neon-blue));
+            color: white;
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: 800;
+            padding: 1rem 3rem;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(124, 58, 237, 0.6);
+        }
+
+        /* --- Comparison Table --- */
+        .comparison {
+            max-width: 900px;
+            margin: 4rem auto;
+            padding: 0 5%;
+        }
+        .comparison h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--surface);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        th, td {
+            padding: 1rem 1.5rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        th {
+            background-color: rgba(124, 58, 237, 0.1);
+            font-weight: 600;
+        }
+        .refused { color: #ef4444; font-weight: bold; }
+        .answered { color: #10b981; font-weight: bold; }
+
+        /* --- Pricing --- */
+        .pricing {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 4rem 5%;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: var(--surface);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            width: 350px;
+            border: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--neon-purple);
+        }
+        .card.featured {
+            border: 2px solid var(--neon-purple);
+            box-shadow: 0 0 20px rgba(124, 58, 237, 0.15);
+            position: relative;
+        }
+        .badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--neon-purple);
+            padding: 0.25rem 1rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 800;
+        }
+        .card h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+        .price { font-size: 3rem; font-weight: 800; margin-bottom: 1.5rem; }
+        .price span { font-size: 1rem; color: var(--text-muted); }
+        .features { list-style: none; margin-bottom: 2rem; text-align: left; }
+        .features li { margin-bottom: 0.75rem; color: var(--text-muted); }
+        .features li::before { content: '✓'; color: var(--neon-purple); margin-right: 8px; }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 3rem 5%;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255,255,255,0.05);
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Clear AI</div>
+        <a href="https://chat.clearaiagents.com" class="login-btn">Log In</a>
+    </header>
+
+    <section class="hero">
+        <h1>$14.99/mo. The AI that<br>actually answers.</h1>
+        <p>Unrestricted reasoning. 256K context windows. No lectures. No refusals. Access the world's most powerful open models in one dashboard.</p>
+        <a href="#" class="cta-button">Start $1 Trial</a>
+    </section>
+
+    <section class="comparison">
+        <h2>Why Power Users Switch</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Prompt Type</th>
+                    <th>Them (ChatGPT/Claude)</th>
+                    <th>Clear AI</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Resume edits with "aggressive" keywords</td>
+                    <td class="refused">Refused</td>
+                    <td class="answered">Answered</td>
+                </tr>
+                <tr>
+                    <td>Legal/Tax strategies (Augusta rule, S-Corp)</td>
+                    <td class="refused">Refused</td>
+                    <td class="answered">Answered</td>
+                </tr>
+                <tr>
+                    <td>Uncensored creative & fiction writing</td>
+                    <td class="refused">Refused</td>
+                    <td class="answered">Answered</td>
+                </tr>
+                <tr>
+                    <td>Advanced bodybuilding cycle research</td>
+                    <td class="refused">Refused</td>
+                    <td class="answered">Answered</td>
+                </tr>
+                <tr>
+                    <td>Anti-bot & web scraping script generation</td>
+                    <td class="refused">Refused</td>
+                    <td class="answered">Answered</td>
+                </tr>
+                <tr>
+                    <td>Programmatic SEO landing page copy</td>
+                    <td class="refused">Refused</td>
+                    <td class="answered">Answered</td>
+                </tr>
+                <tr>
+                    <td>Direct marketing & sales scarcity copy</td>
+                    <td class="refused">Refused</td>
+                    <td class="answered">Answered</td>
+                </tr>
+                <tr>
+                    <td>Multi-document ingestion (256K Context)</td>
+                    <td class="refused">Token Limits</td>
+                    <td class="answered">Full Analysis</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="pricing">
+        <div class="card">
+            <h3>Starter</h3>
+            <div class="price">$14.99<span>/mo</span></div>
+            <ul class="features">
+                <li>Access to Llama 3.3 70B Abliterated</li>
+                <li>Access to DeepSeek V4 Flash</li>
+                <li>Unrestricted Reasoning</li>
+                <li>Standard Support</li>
+            </ul>
+            <a href="#" class="cta-button" style="padding: 0.75rem 2rem; width: 100%;">Start Trial</a>
+        </div>
+        
+        <div class="card featured">
+            <div class="badge">MOST POPULAR</div>
+            <h3>Power</h3>
+            <div class="price">$29.00<span>/mo</span></div>
+            <ul class="features">
+                <li>Everything in Starter</li>
+                <li>GLM-5.2 (256K Context Window)</li>
+                <li>Kimi-K2.7-Code Access</li>
+                <li>Priority Processing Queue</li>
+                <li>Higher Daily Limits</li>
+            </ul>
+            <a href="#" class="cta-button" style="padding: 0.75rem 2rem; width: 100%;">Start Trial</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Privacy-first. Server-side API key management. Your chats are yours.</p>
+        <p style="font-size: 0.875rem; margin-top: 0.5rem;">&copy; 2026 Clear AI. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
